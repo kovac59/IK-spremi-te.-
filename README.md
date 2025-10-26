@@ -1,0 +1,2 @@
+# IK-spremi-te.-
+Odličan! 
